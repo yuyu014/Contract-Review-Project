@@ -9,3 +9,8 @@
 
 ## 复现记录
 已成功跑通SVM基线，测试集宏平均F1值为0.61。大模型对比实验将在后续M3阶段进行。
+
+## M3阶段新增模型
+- 运行 `04_random_forest.py` 测试随机森林模型。
+- 运行 `05_finetune_bert.py` 进行RoBERTa微调（需注意显存限制）。
+- 运行 `06_llm_prompting.py` 测试大模型API审核效果。
