@@ -14,3 +14,9 @@
 - 运行 `04_random_forest.py` 测试随机森林模型。
 - 运行 `05_finetune_bert.py` 进行RoBERTa微调（需注意显存限制）。
 - 运行 `06_llm_prompting.py` 测试大模型API审核效果。
+
+## M4阶段对比实验说明
+- `07_rf_tuning.py`: 随机森林调参与评估
+- `08_bert_tuning.py`: RoBERTa调参及测试集分类报告
+- `09_llm_eval.py`: GLM-4大模型批量评估
+- `10_plot_comparison.py`: 模型指标对比柱状图生成
