@@ -1,0 +1,7 @@
+{
+  "model_name": "随机森林过采样与类别权重优化",
+  "accuracy": 0.85,
+  "macro_f1": 0.6666666666666666,
+  "high_recall": 0.0,
+  "runtime_seconds": 0.8570766448974609
+}
