@@ -20,3 +20,19 @@
 - `08_bert_tuning.py`: RoBERTa调参及测试集分类报告
 - `09_llm_eval.py`: GLM-4大模型批量评估
 - `10_plot_comparison.py`: 模型指标对比柱状图生成
+
+## M5阶段优化与失败归因说明
+
+本阶段代码与结果位于仓库根目录及 `m5_results/` 文件夹中。
+
+### 优化脚本
+- `12_optimize_llm_cot.py`：GLM-4 提示词升级为标签边界定义 + 思维链 + JSON 输出约束
+- `13_optimize_roberta_weighted.py`：RoBERTa 引入类别加权交叉熵损失，提高高风险类别权重
+- `14_optimize_rf_resample.py`：随机森林对少数类过采样并设置类别权重
+- `15_analyze_failure_and_plot.py`：汇总优化前后指标、生成失败案例明细和对比柱状图
+
+### 结果文件说明
+- `m5_results/m5_before_after_metrics.csv`：优化前后指标对比表
+- `m5_results/m5_failure_cases.csv`：失败案例归因明细
+- `m5_results/m5_optimization_comparison.png`：图4-1 优化前后评估指标对比柱状图
+- 其余 json 与 predictions.csv 为各模型优化后的逐样本预测与指标原始记录
