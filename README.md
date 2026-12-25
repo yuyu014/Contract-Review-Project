@@ -36,3 +36,10 @@
 - `m5_results/m5_failure_cases.csv`：失败案例归因明细
 - `m5_results/m5_optimization_comparison.png`：图4-1 优化前后评估指标对比柱状图
 - 其余 json 与 predictions.csv 为各模型优化后的逐样本预测与指标原始记录
+
+## M6阶段（第15周）可视化与英文写作说明
+
+- `16_visualize_contract_cases.py`：生成合同审核案例可视化图与预测矩阵
+- `m6_results/contract_case_visualization.png`：典型高风险条款多模型审核案例图
+- `m6_results/contract_case_prediction_matrix.csv`：20条测试样本多模型预测矩阵
+- 英文摘要、英文章节及报告初稿见 `report_assets/` 目录
